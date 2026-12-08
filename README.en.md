@@ -4,7 +4,7 @@
 
 A game launcher for Windows that puts your games, messengers and tools on one screen. Works for both PC cafés and home PCs.
 
-![PlayDock screenshot](docs/screenshot.png)
+![PlayDock screenshot](docs/playdock-launcher.png)
 
 ## 📥 Install
 

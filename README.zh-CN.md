@@ -4,7 +4,7 @@
 
 一款 Windows 游戏启动器，把游戏、聊天软件和常用工具集中在一个界面里。网吧和个人电脑都适用。
 
-![PlayDock 截图](docs/screenshot.png)
+![PlayDock 截图](docs/playdock-launcher.png)
 
 ## 📥 安装
 

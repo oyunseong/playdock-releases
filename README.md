@@ -4,7 +4,7 @@
 
 게임·메신저·도구를 한 화면에서 실행하는 Windows용 게임 런처예요. PC방과 개인 PC 모두에서 쓸 수 있어요.
 
-![PlayDock 화면](docs/screenshot.png)
+![PlayDock 화면](docs/playdock-launcher.png)
 
 ## 📥 설치
 

@@ -4,7 +4,7 @@
 
 ゲーム・メッセンジャー・ツールをひとつの画面から起動できる Windows 用ゲームランチャーです。ネットカフェでも個人の PC でも使えます。
 
-![PlayDock スクリーンショット](docs/screenshot.png)
+![PlayDock スクリーンショット](docs/playdock-launcher.png)
 
 ## 📥 インストール
 
